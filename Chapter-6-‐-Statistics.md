@@ -2,8 +2,8 @@
 
 # Topics to Review Before Your Interview
 
-## Properties of Random Variables
+### Properties of Random Variables
 
-# Law of Large Numbers
+## Law of Large Numbers
 
 # 
