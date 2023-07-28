@@ -8,6 +8,8 @@
 
 ## Basics
 
+### Conditional Probability
+
 ## Law of Total Probability
 
 ## Counting
