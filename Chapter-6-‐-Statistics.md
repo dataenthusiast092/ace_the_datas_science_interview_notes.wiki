@@ -1,6 +1,6 @@
 # Some Key Terms
 
-# Interview Specific
+# Interview Topics
 ## Topics to Review Before Your Interview
 
 ### Properties of Random Variables
