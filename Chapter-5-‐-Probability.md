@@ -4,9 +4,8 @@
 
 2. **Conditional Probability:** The probability of an event A, given that another event B has already occurred.
 
-# Probability Basics
-
-## Basics
+# Interview Topics
+## Probability Basics
 
 ### Conditional Probability
 
